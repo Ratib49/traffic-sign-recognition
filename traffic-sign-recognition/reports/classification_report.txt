@@ -1,0 +1,49 @@
+                                 precision    recall  f1-score   support
+
+                 Speed limit 20      1.000     1.000     1.000        60
+                 Speed limit 30      0.996     1.000     0.998       720
+                 Speed limit 50      1.000     0.999     0.999       750
+                 Speed limit 60      1.000     0.991     0.996       450
+                 Speed limit 70      1.000     0.994     0.997       660
+                 Speed limit 80      0.992     0.997     0.994       630
+          End of speed limit 80      1.000     1.000     1.000       150
+                Speed limit 100      0.989     0.998     0.993       450
+                Speed limit 120      0.991     1.000     0.996       450
+                  No overtaking      0.998     1.000     0.999       480
+       No overtaking for trucks      0.998     1.000     0.999       660
+  Priority at next intersection      0.986     1.000     0.993       420
+                  Priority road      1.000     0.981     0.990       690
+                       Give way      0.999     0.997     0.998       720
+                           Stop      0.993     1.000     0.996       270
+                    No vehicles      0.946     1.000     0.972       210
+                      No trucks      1.000     1.000     1.000       150
+                       No entry      1.000     0.994     0.997       360
+                         Danger      1.000     0.954     0.976       390
+                      Bend left      1.000     1.000     1.000        60
+                     Bend right      0.989     1.000     0.994        90
+                    Double bend      0.989     0.956     0.972        90
+                    Uneven road      1.000     1.000     1.000       120
+                  Slippery road      0.852     1.000     0.920       150
+                   Road narrows      1.000     1.000     1.000        90
+                     Road works      1.000     0.992     0.996       480
+                Traffic signals      0.947     0.983     0.965       180
+            Pedestrian crossing      0.882     1.000     0.938        60
+              Children crossing      1.000     1.000     1.000       150
+              Cyclists crossing      1.000     1.000     1.000        90
+                    Snow or ice      1.000     0.820     0.901       150
+                   Wild animals      1.000     1.000     1.000       270
+        End of all restrictions      0.984     1.000     0.992        60
+               Turn right ahead      0.991     1.000     0.995       210
+                Turn left ahead      1.000     1.000     1.000       120
+                     Ahead only      1.000     1.000     1.000       390
+              Straight or right      1.000     1.000     1.000       120
+               Straight or left      0.984     1.000     0.992        60
+                     Keep right      1.000     1.000     1.000       690
+                      Keep left      1.000     0.967     0.983        90
+                     Roundabout      1.000     0.978     0.989        90
+           End of no overtaking      1.000     1.000     1.000        60
+End of no overtaking for trucks      1.000     1.000     1.000        90
+
+                       accuracy                          0.993     12630
+                      macro avg      0.988     0.991     0.989     12630
+                   weighted avg      0.993     0.993     0.993     12630
